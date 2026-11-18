@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, results and model weights (too large / not redistributable)
+data/
+Dataset/
+Results/
+outputs/
+cache/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

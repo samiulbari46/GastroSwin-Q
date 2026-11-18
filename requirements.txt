@@ -1,0 +1,16 @@
+# Install PyTorch first, matching your CUDA version: https://pytorch.org/get-started/locally/
+torch>=2.1
+torchvision
+timm>=0.9
+albumentations>=1.4
+opencv-python-headless
+numpy
+pandas
+scipy
+scikit-learn
+optuna
+matplotlib
+tqdm
+openpyxl
+fvcore
+thop
