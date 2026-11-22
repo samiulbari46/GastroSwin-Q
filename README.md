@@ -1,4 +1,4 @@
-# Swin-T + VSA + OPE with INT8 Quantization-Aware Training for GI Endoscopy Classification
+# Swin-T (tiny) + VSA + OPE with INT8 Quantization-Aware Training for GI Endoscopy Classification
 
 Code for classifying 19 gastrointestinal (GI) findings and anatomical landmarks in the
 [GastroVision](https://github.com/DebeshJha/GastroVision) dataset with a Swin Transformer (Swin-T) extended with
